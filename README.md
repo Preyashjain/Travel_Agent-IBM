@@ -1,94 +1,31 @@
-🧳 Travel Agent – IBM Watsonx AI Project
-📌 Overview
-The Travel Agent is an Agentic AI project built using IBM Watsonx.ai.
-It leverages Granite LLM and a vector index of travel data to provide:
+# 🧭 Travel Agent - IBM Watsonx
 
-Personalized travel recommendations
+This project is an **AI-powered Travel Planning Agent** built using **IBM Watsonx** and **Flutter**.  
+It helps users plan trips by providing real-time suggestions for destinations, itineraries, transport, and accommodation based on their preferences and budget.
 
-Destination details, activities, and budget planning
+---
 
-Context-aware responses using vector-based document search
+## 🚀 Features
+- 🗺️ **Destination Recommendations** based on user interests and budget.  
+- 📅 **Dynamic Itinerary Planner** for customizable trip schedules.  
+- 🏨 **Accommodation & Travel Suggestions** with real-time updates.  
+- 🌦️ **Weather Integration** for better planning.  
+- 💬 **Natural Language Interaction** powered by IBM Watsonx AI.  
+- 📂 **Vector Index Support** for retrieving relevant travel information.  
 
-This project demonstrates how to build and deploy an agent-based AI assistant in IBM Watsonx and connect it to real-world travel data sources.
+---
 
-🚀 Features
-✅ AI-powered travel recommendations
+## 🛠️ Tech Stack
+- **Frontend:** Flutter  
+- **Backend / AI Services:** IBM Watsonx AI, IBM Granite Model  
+- **Database / Indexing:** IBM Cloud Lite (Vector Index)  
+- **Version Control:** Git, GitHub  
 
-✅ Context-aware Q&A using a vector index
+---
 
-✅ Google Search tool integration for live updates
+## 📦 Setup Instructions
 
-✅ Deployed as an AI service on Watsonx
-
-✅ Exportable and shareable as a GitHub project
-
-🛠️ Tech Stack
-Platform: IBM Watsonx.ai
-
-Model: Granite 3-3-8b-instruct
-
-Framework: LangGraph
-
-Tools: Google Search, Custom Tools (optional)
-
-Deployment: Watsonx AI service
-
-📂 Project Structure
-pgsql
-Copy
-Edit
-travel_agent_watsonx/
-│── assets/
-│   ├── vector_index_travel.pdf
-│   └── other_assets.json
-│── config/
-│   └── travel_agent_config.json
-│── deployments/
-│   └── service_details.json
-│── README.md
-📦 Installation & Setup
-Clone the repository
-
-bash
-Copy
-Edit
-git clone https://github.com/<your-username>/<repo-name>.git
-cd travel_agent_watsonx
-Import the project into Watsonx
-
-Go to IBM Watsonx.ai → Projects
-
-Click Import Project
-
-Select the .zip file from this repository
-
-Deploy the AI Service
-
-Open the Travel_agent asset
-
-Click Deploy → Select deployment space → Deploy
-
-Access the deployed API endpoint in your Watsonx deployment tab
-
-📜 How to Use
-Upload a travel-related vector index PDF (e.g., travel guides, destinations list).
-
-Ask the AI questions like:
-
-"Plan me a 7-day trip to Switzerland under $2000."
-
-"What are the top tourist spots in Tokyo?"
-
-The AI uses:
-
-Vector search for document grounding
-
-Google Search for live updates
-
-Get AI-driven travel suggestions instantly.
-
-🤝 Contributions
-Feel free to fork the repository, suggest improvements, or add more data sources and tools for the Travel Agent.
-
-📜 License
-This project is for educational purposes only under IBM SkillsBuild and Watsonx.ai free tier usage.
+1. **Clone the Repository:**
+   ```bash
+   git clone https://github.com/Preyashjain/Travel_Agent-IBM.git
+   cd Travel_Agent-IBM
